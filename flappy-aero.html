@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy Aero</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+    body {
+    margin: 0;
+    padding: 0;
+    font-family: "Inter", sans-serif;
+    background: #e0e0e0;
+    color: #333333;
+}
+
+    h1 { 
+    margin: 20px 0px;
+    font-weight:600;
+    font-size: 3em;
+}
+
+    .header {
+    text-align: center;
+    padding: 20px 20px 1px;
+    position: relative;
+    }
+
+    .iframe {
+        display: block;
+        margin: auto;
+
+    }
+
+  .home-btn {
+  position: fixed;
+  top: 50px !important;
+  left: 200px !important;
+  z-index: 10;
+  margin: 0;
+
+  padding: 8px 16px;
+  background-color: #333;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  font-size: 16px;
+  border-radius: 8px;
+
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+  .home-btn:hover {
+  background-color: #555;
+  transform: scale(1.05);
+  text-decoration: none;
+}
+
+.computer {
+    display: none;
+}
+
+@media (min-width: 1300px) {
+
+    .computer {
+    display: block;
+    }
+}
+
+@media (max-width: 600px) {
+  .home-btn{
+    left: 5px !important;
+    top: 8px !important;
+  }
+}
+
+</style>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+    <h1> Flappy Aero by FrutigerAero Games</h1>
+    <a href="https://utilityman123.github.io/" class="home-btn">Home</a>
+
+    </header>
+
+    <div class="computer">
+
+    <iframe src="https://frutigeraerogames.com/wp-content/plugins/flappyfrutiger/flappyfrutiger.html"
+    width="1000" height="600" class="iframe"> </iframe>
+
+    </div>
+
+    
+</body>
+
+</html>
